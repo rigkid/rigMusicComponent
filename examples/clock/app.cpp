@@ -2,6 +2,7 @@
 
 #include "core/RigKitEngine.h"
 #include "core/pack/MPack.h"
+#include "ecs/MEcs.h"
 #include "packs/rigComponent/src/rigComponent.h"
 #include "packs/rigMusicComponent/src/CMusicClock.h"
 #include "packs/rigMusicComponent/src/CMusicTransport.h"
